@@ -2,6 +2,8 @@
 
 The goal for this project is to help the computer science students work together as a team in order to accomplish a task. Within this project there is documentation and understanding for each group member to work as a whole.
 
+Navigate to docs, and AssessmentHelper_Local_Setup.md for instructions
+
 ## The Primary Objectives that this capstone aims to complete are in these 5 areas
 
 1. Build a centralized system that manages:  
