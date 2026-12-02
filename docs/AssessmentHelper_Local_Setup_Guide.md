@@ -76,7 +76,7 @@ COURSEBOOK_PREFIX=CS
 **Important:** These are placeholders, not production credentials. Get the appropriate CourseBook/API and anonymization values from the team. The importer may fail without them, and the backend is configured to wait for the importer to finish successfully.
 
 - Do **not** commit `.env` to Git or share passwords/API keys in chat or screenshots.
-- Keep `.env.example` free of real secrets.
+- Keep `.env.example` free of real secrets, you can delete it as long as you have a .env
 - You can inspect resolved variables with `docker compose config --environment`, but **do not share its output** because it may reveal secrets.
 
 ## 4. Start the Database, Importer, and Backend
@@ -280,6 +280,12 @@ Another program may be using that port. Check for an existing PostgreSQL service
 The files mounted under `/docker-entrypoint-initdb.d/` run **only when PostgreSQL initializes a new data directory**. Restarting the container does not rerun them against an existing database volume.
 
 For schema changes, use an intentional migration or apply SQL to the existing development database. Do not erase the volume as a routine troubleshooting step.
+
+### I. Internal Server Error
+
+Make sure you are `**\AssessmentHelperCapstone\` before running `test-path .env` if `false` shows up then you need to create .env, copy the above `.env`, and replace the `NEBULALABS_API_KEY` and `ANONYMIZATION_KEY`.
+
+then `docker compose up -d`, `cd frontend`, `docker compose up --build -d`, `npm install`, `npm run dev`, then navigate to refresh unknowns and the server errors should be fixed
 
 ## 10. Useful Commands Cheat Sheet
 
